@@ -57,3 +57,20 @@
 *   `config/` - Configuration (DB).
 *   `includes/` - Header/Footer.
 *   `public/` - Static assets.
+
+## Screenshots
+
+### Authentication & Dashboard
+![Login Popup](verification/1_login_popup.png)
+![Student Dashboard](verification/1_student_dashboard.png)
+![Admin Dashboard](verification/2_dashboard.png)
+![Dashboard with Custom Exam](verification/2_dashboard_with_custom_exam.png)
+
+### Exam Interface
+![Exam Interface](verification/3_exam_interface.png)
+![Taking Exam](verification/3_take_exam.png)
+
+### Results
+![Result Summary](verification/4_result.png)
+![Result Page](verification/4_result_page.png)
+
